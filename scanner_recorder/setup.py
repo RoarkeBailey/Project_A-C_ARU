@@ -24,6 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
-        ],
+        	'recorder_node = scanner_recorder.recorder_node:main',
+	],
     },
 )
