@@ -6,6 +6,9 @@ import os
 
 from mcap.writer import Writer
 from .plugin_fairy import FairyLiDARPlugin
+from .plugin_zed import ZEDCameraPlugin
+from .plugin_imu import IMUPlugin
+from .plugin_gps import GPSPlugin
 
 class RecorderNode(Node):
     def __init__(self):
@@ -24,6 +27,12 @@ class RecorderNode(Node):
         # Load plugins
         self.plugins = [
             FairyLiDARPlugin(),
+	    ZEDCameraPlugin(0),
+	    ZEDCameraPlugin(1),
+	    ZEDCameraPlugin(2),
+            IMUPlugin(),
+	    GPSPlugin(),
+
         ]
 
         # Open MCAP file
