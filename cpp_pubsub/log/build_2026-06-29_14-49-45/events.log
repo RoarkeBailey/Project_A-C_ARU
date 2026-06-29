@@ -1,0 +1,232 @@
+[0.000000] (-) TimerEvent: {}
+[0.002092] (cpp_pubsub) JobQueued: {'identifier': 'cpp_pubsub', 'dependencies': OrderedDict()}
+[0.002247] (cpp_pubsub) JobStarted: {'identifier': 'cpp_pubsub'}
+[0.033877] (cpp_pubsub) JobProgress: {'identifier': 'cpp_pubsub', 'progress': 'cmake'}
+[0.036817] (cpp_pubsub) JobProgress: {'identifier': 'cpp_pubsub', 'progress': 'build'}
+[0.038991] (cpp_pubsub) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/roarke/ros2_ws/cpp_pubsub/build/cpp_pubsub', '--', '-j2', '-l2'], 'cwd': '/home/roarke/ros2_ws/cpp_pubsub/build/cpp_pubsub', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'roarke'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/lib:/home/roarke/ros2_ws/install/examples_rclcpp_wait_set/lib:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_composition/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{61c54bbd-c2c6-5271-96e7-009a87ff44bf}'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/roarke'), ('OLDPWD', '/home/roarke/ros2_ws/cpp_pubsub/src'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('_colcon_cd_root', '/opt/ros/humble/'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/roarke/ros2_ws/tutorial_interfaces/install:/home/roarke/ros2_ws/install:/home/roarke/ros2_ws/cpp_pubsub/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'roarke'), ('NAME', 'LAPTOP-RKND41HI'), ('WSL_INTEROP', '/run/WSL/317_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Windows/System32:/mnt/c/Windows:/mnt/c/Windows/System32/wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/MATLAB/R2024a/bin:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/nodejs/:/mnt/c/Users/Roarke/AppData/Roaming/Code/User/globalStorage/bmd.stm32-for-vscode/@xpack-dev-tools/arm-none-eabi-gcc/14.2.1-1.1.1/.content/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/WireGuard/:/mnt/c/Program Files (x86)/ZeroTier/One/:/mnt/c/Users/Roarke/AppData/Local/Programs/Python/Launcher/:/mnt/c/Users/Roarke/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/Roarke/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/Users/Roarke/AppData/Roaming/npm:/mnt/c/Users/Roarke/AppData/Local/Python/bin:/mnt/c/Users/Roarke/AppData/Local/pixi/bin/:/mnt/c/Users/Roarke/.pixi/bin:/snap/bin'), ('WT_SESSION', '0937f8f7-8b27-43cf-bb1f-06e0b8abb422'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces:/home/roarke/ros2_ws/install/cpp_pubsub:/home/roarke/ros2_ws/install/scanner_recorder:/home/roarke/ros2_ws/install/launch_testing_examples:/home/roarke/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/roarke/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/roarke/ros2_ws/install/examples_rclpy_minimal_service:/home/roarke/ros2_ws/install/examples_rclpy_minimal_publisher:/home/roarke/ros2_ws/install/examples_rclpy_minimal_client:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_server:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_client:/home/roarke/ros2_ws/install/examples_rclpy_guard_conditions:/home/roarke/ros2_ws/install/examples_rclpy_executors:/home/roarke/ros2_ws/install/examples_rclcpp_wait_set:/home/roarke/ros2_ws/install/examples_rclcpp_multithreaded_executor:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_timer:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_subscriber:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_service:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_publisher:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_composition:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_client:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_action_server:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_action_client:/home/roarke/ros2_ws/install/examples_rclcpp_cbg_executor:/home/roarke/ros2_ws/install/examples_rclcpp_async_client:/home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/roarke/ros2_ws/cpp_pubsub/build/cpp_pubsub'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages:/home/roarke/ros2_ws/install/scanner_recorder/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/launch_testing_examples/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_pointcloud_publisher/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_subscriber/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_service/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_publisher/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_client/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_server/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_client/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_guard_conditions/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_executors/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces:/home/roarke/ros2_ws/install/cpp_pubsub:/home/roarke/ros2_ws/install/examples_rclcpp_wait_set:/home/roarke/ros2_ws/install/examples_rclcpp_multithreaded_executor:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_timer:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_subscriber:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_service:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_publisher:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_composition:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_client:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_action_server:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_action_client:/home/roarke/ros2_ws/install/examples_rclcpp_cbg_executor:/home/roarke/ros2_ws/install/examples_rclcpp_async_client:/home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub:/home/roarke/ros2_ws/install/scanner_recorder:/home/roarke/ros2_ws/install/launch_testing_examples:/home/roarke/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/roarke/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/roarke/ros2_ws/install/examples_rclpy_minimal_service:/home/roarke/ros2_ws/install/examples_rclpy_minimal_publisher:/home/roarke/ros2_ws/install/examples_rclpy_minimal_client:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_server:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_client:/home/roarke/ros2_ws/install/examples_rclpy_guard_conditions:/home/roarke/ros2_ws/install/examples_rclpy_executors:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[0.099447] (-) TimerEvent: {}
+[0.179763] (cpp_pubsub) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target talker\x1b[0m\n'}
+[0.180187] (cpp_pubsub) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target listener\x1b[0m\n'}
+[0.199669] (-) TimerEvent: {}
+[0.228722] (cpp_pubsub) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/talker.dir/src/publisher_member_function.cpp.o\x1b[0m\n'}
+[0.229499] (cpp_pubsub) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/listener.dir/src/subscriber_member_function.cpp.o\x1b[0m\n'}
+[0.300113] (-) TimerEvent: {}
+[0.403473] (-) TimerEvent: {}
+[0.504083] (-) TimerEvent: {}
+[0.608823] (-) TimerEvent: {}
+[0.709630] (-) TimerEvent: {}
+[0.810445] (-) TimerEvent: {}
+[0.911365] (-) TimerEvent: {}
+[1.015990] (-) TimerEvent: {}
+[1.116540] (-) TimerEvent: {}
+[1.217197] (-) TimerEvent: {}
+[1.318080] (-) TimerEvent: {}
+[1.420158] (-) TimerEvent: {}
+[1.523763] (-) TimerEvent: {}
+[1.624270] (-) TimerEvent: {}
+[1.724834] (-) TimerEvent: {}
+[1.825692] (-) TimerEvent: {}
+[1.931783] (-) TimerEvent: {}
+[2.032330] (-) TimerEvent: {}
+[2.133029] (-) TimerEvent: {}
+[2.233717] (-) TimerEvent: {}
+[2.334413] (-) TimerEvent: {}
+[2.439516] (-) TimerEvent: {}
+[2.540013] (-) TimerEvent: {}
+[2.640605] (-) TimerEvent: {}
+[2.741656] (-) TimerEvent: {}
+[2.842339] (-) TimerEvent: {}
+[2.943209] (-) TimerEvent: {}
+[3.047859] (-) TimerEvent: {}
+[3.148463] (-) TimerEvent: {}
+[3.249098] (-) TimerEvent: {}
+[3.349973] (-) TimerEvent: {}
+[3.455900] (-) TimerEvent: {}
+[3.556544] (-) TimerEvent: {}
+[3.657212] (-) TimerEvent: {}
+[3.757910] (-) TimerEvent: {}
+[3.858713] (-) TimerEvent: {}
+[3.959615] (-) TimerEvent: {}
+[4.063788] (-) TimerEvent: {}
+[4.164312] (-) TimerEvent: {}
+[4.264881] (-) TimerEvent: {}
+[4.371524] (-) TimerEvent: {}
+[4.475021] (-) TimerEvent: {}
+[4.579809] (-) TimerEvent: {}
+[4.680448] (-) TimerEvent: {}
+[4.781239] (-) TimerEvent: {}
+[4.882091] (-) TimerEvent: {}
+[4.987794] (-) TimerEvent: {}
+[5.088345] (-) TimerEvent: {}
+[5.189058] (-) TimerEvent: {}
+[5.290469] (-) TimerEvent: {}
+[5.391285] (-) TimerEvent: {}
+[5.491753] (-) TimerEvent: {}
+[5.595770] (-) TimerEvent: {}
+[5.696366] (-) TimerEvent: {}
+[5.797078] (-) TimerEvent: {}
+[5.897853] (-) TimerEvent: {}
+[6.003535] (-) TimerEvent: {}
+[6.104032] (-) TimerEvent: {}
+[6.204628] (-) TimerEvent: {}
+[6.305343] (-) TimerEvent: {}
+[6.407891] (-) TimerEvent: {}
+[6.508460] (-) TimerEvent: {}
+[6.611669] (-) TimerEvent: {}
+[6.712389] (-) TimerEvent: {}
+[6.816021] (-) TimerEvent: {}
+[6.916803] (-) TimerEvent: {}
+[7.017430] (-) TimerEvent: {}
+[7.123515] (-) TimerEvent: {}
+[7.224052] (-) TimerEvent: {}
+[7.324837] (-) TimerEvent: {}
+[7.432553] (-) TimerEvent: {}
+[7.533667] (-) TimerEvent: {}
+[7.634424] (-) TimerEvent: {}
+[7.735467] (-) TimerEvent: {}
+[7.839821] (-) TimerEvent: {}
+[7.940424] (-) TimerEvent: {}
+[8.041084] (-) TimerEvent: {}
+[8.143936] (-) TimerEvent: {}
+[8.247528] (-) TimerEvent: {}
+[8.348189] (-) TimerEvent: {}
+[8.448806] (-) TimerEvent: {}
+[8.549752] (-) TimerEvent: {}
+[8.651675] (-) TimerEvent: {}
+[8.755796] (-) TimerEvent: {}
+[8.856317] (-) TimerEvent: {}
+[8.956860] (-) TimerEvent: {}
+[9.057529] (-) TimerEvent: {}
+[9.163725] (-) TimerEvent: {}
+[9.264288] (-) TimerEvent: {}
+[9.364939] (-) TimerEvent: {}
+[9.465428] (-) TimerEvent: {}
+[9.565916] (-) TimerEvent: {}
+[9.666608] (-) TimerEvent: {}
+[9.771932] (-) TimerEvent: {}
+[9.872556] (-) TimerEvent: {}
+[9.973190] (-) TimerEvent: {}
+[10.074038] (-) TimerEvent: {}
+[10.174979] (-) TimerEvent: {}
+[10.279789] (-) TimerEvent: {}
+[10.380303] (-) TimerEvent: {}
+[10.480881] (-) TimerEvent: {}
+[10.581568] (-) TimerEvent: {}
+[10.682708] (-) TimerEvent: {}
+[10.787523] (-) TimerEvent: {}
+[10.888267] (-) TimerEvent: {}
+[10.989073] (-) TimerEvent: {}
+[11.089739] (-) TimerEvent: {}
+[11.190430] (-) TimerEvent: {}
+[11.295758] (-) TimerEvent: {}
+[11.387789] (cpp_pubsub) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable talker\x1b[0m\n'}
+[11.396015] (-) TimerEvent: {}
+[11.496638] (-) TimerEvent: {}
+[11.597396] (-) TimerEvent: {}
+[11.699251] (-) TimerEvent: {}
+[11.799842] (-) TimerEvent: {}
+[11.903445] (-) TimerEvent: {}
+[12.003961] (-) TimerEvent: {}
+[12.104549] (-) TimerEvent: {}
+[12.205457] (-) TimerEvent: {}
+[12.227537] (cpp_pubsub) StdoutLine: {'line': b'[ 75%] Built target talker\n'}
+[12.305948] (-) TimerEvent: {}
+[12.415241] (-) TimerEvent: {}
+[12.523055] (-) TimerEvent: {}
+[12.626852] (-) TimerEvent: {}
+[12.732499] (-) TimerEvent: {}
+[12.839129] (-) TimerEvent: {}
+[12.941408] (-) TimerEvent: {}
+[13.050365] (-) TimerEvent: {}
+[13.152643] (-) TimerEvent: {}
+[13.255736] (-) TimerEvent: {}
+[13.364762] (-) TimerEvent: {}
+[13.468495] (-) TimerEvent: {}
+[13.573802] (-) TimerEvent: {}
+[13.677176] (-) TimerEvent: {}
+[13.778731] (-) TimerEvent: {}
+[13.886237] (-) TimerEvent: {}
+[13.991610] (-) TimerEvent: {}
+[14.100590] (-) TimerEvent: {}
+[14.202568] (-) TimerEvent: {}
+[14.310582] (-) TimerEvent: {}
+[14.420100] (-) TimerEvent: {}
+[14.527021] (-) TimerEvent: {}
+[14.636551] (-) TimerEvent: {}
+[14.740937] (-) TimerEvent: {}
+[14.843192] (-) TimerEvent: {}
+[14.943979] (-) TimerEvent: {}
+[15.053010] (-) TimerEvent: {}
+[15.153892] (-) TimerEvent: {}
+[15.259328] (-) TimerEvent: {}
+[15.368291] (-) TimerEvent: {}
+[15.470080] (-) TimerEvent: {}
+[15.571121] (-) TimerEvent: {}
+[15.673054] (-) TimerEvent: {}
+[15.773903] (-) TimerEvent: {}
+[15.879553] (-) TimerEvent: {}
+[15.981970] (-) TimerEvent: {}
+[16.090855] (-) TimerEvent: {}
+[16.193019] (-) TimerEvent: {}
+[16.300645] (-) TimerEvent: {}
+[16.409262] (-) TimerEvent: {}
+[16.514013] (-) TimerEvent: {}
+[16.616896] (-) TimerEvent: {}
+[16.717710] (-) TimerEvent: {}
+[16.819127] (-) TimerEvent: {}
+[16.928115] (-) TimerEvent: {}
+[17.032885] (-) TimerEvent: {}
+[17.141906] (-) TimerEvent: {}
+[17.244355] (-) TimerEvent: {}
+[17.353736] (-) TimerEvent: {}
+[17.454952] (-) TimerEvent: {}
+[17.555664] (-) TimerEvent: {}
+[17.656436] (-) TimerEvent: {}
+[17.757658] (-) TimerEvent: {}
+[17.863845] (-) TimerEvent: {}
+[17.966536] (-) TimerEvent: {}
+[18.073422] (-) TimerEvent: {}
+[18.181542] (-) TimerEvent: {}
+[18.287216] (-) TimerEvent: {}
+[18.388136] (-) TimerEvent: {}
+[18.488825] (-) TimerEvent: {}
+[18.554631] (cpp_pubsub) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable listener\x1b[0m\n'}
+[18.589175] (-) TimerEvent: {}
+[18.689874] (-) TimerEvent: {}
+[18.790871] (-) TimerEvent: {}
+[18.891941] (-) TimerEvent: {}
+[19.019650] (-) TimerEvent: {}
+[19.121331] (-) TimerEvent: {}
+[19.230569] (-) TimerEvent: {}
+[19.340358] (-) TimerEvent: {}
+[19.449503] (-) TimerEvent: {}
+[19.554945] (-) TimerEvent: {}
+[19.636869] (cpp_pubsub) StdoutLine: {'line': b'[100%] Built target listener\n'}
+[19.655566] (-) TimerEvent: {}
+[19.670288] (cpp_pubsub) CommandEnded: {'returncode': 0}
+[19.672229] (cpp_pubsub) JobProgress: {'identifier': 'cpp_pubsub', 'progress': 'install'}
+[19.696441] (cpp_pubsub) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/roarke/ros2_ws/cpp_pubsub/build/cpp_pubsub'], 'cwd': '/home/roarke/ros2_ws/cpp_pubsub/build/cpp_pubsub', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'roarke'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/lib:/home/roarke/ros2_ws/install/examples_rclcpp_wait_set/lib:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_composition/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{61c54bbd-c2c6-5271-96e7-009a87ff44bf}'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/roarke'), ('OLDPWD', '/home/roarke/ros2_ws/cpp_pubsub/src'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('_colcon_cd_root', '/opt/ros/humble/'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/roarke/ros2_ws/tutorial_interfaces/install:/home/roarke/ros2_ws/install:/home/roarke/ros2_ws/cpp_pubsub/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'roarke'), ('NAME', 'LAPTOP-RKND41HI'), ('WSL_INTEROP', '/run/WSL/317_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Windows/System32:/mnt/c/Windows:/mnt/c/Windows/System32/wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/MATLAB/R2024a/bin:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/nodejs/:/mnt/c/Users/Roarke/AppData/Roaming/Code/User/globalStorage/bmd.stm32-for-vscode/@xpack-dev-tools/arm-none-eabi-gcc/14.2.1-1.1.1/.content/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/WireGuard/:/mnt/c/Program Files (x86)/ZeroTier/One/:/mnt/c/Users/Roarke/AppData/Local/Programs/Python/Launcher/:/mnt/c/Users/Roarke/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/Roarke/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/Users/Roarke/AppData/Roaming/npm:/mnt/c/Users/Roarke/AppData/Local/Python/bin:/mnt/c/Users/Roarke/AppData/Local/pixi/bin/:/mnt/c/Users/Roarke/.pixi/bin:/snap/bin'), ('WT_SESSION', '0937f8f7-8b27-43cf-bb1f-06e0b8abb422'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces:/home/roarke/ros2_ws/install/cpp_pubsub:/home/roarke/ros2_ws/install/scanner_recorder:/home/roarke/ros2_ws/install/launch_testing_examples:/home/roarke/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/roarke/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/roarke/ros2_ws/install/examples_rclpy_minimal_service:/home/roarke/ros2_ws/install/examples_rclpy_minimal_publisher:/home/roarke/ros2_ws/install/examples_rclpy_minimal_client:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_server:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_client:/home/roarke/ros2_ws/install/examples_rclpy_guard_conditions:/home/roarke/ros2_ws/install/examples_rclpy_executors:/home/roarke/ros2_ws/install/examples_rclcpp_wait_set:/home/roarke/ros2_ws/install/examples_rclcpp_multithreaded_executor:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_timer:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_subscriber:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_service:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_publisher:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_composition:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_client:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_action_server:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_action_client:/home/roarke/ros2_ws/install/examples_rclcpp_cbg_executor:/home/roarke/ros2_ws/install/examples_rclcpp_async_client:/home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/roarke/ros2_ws/cpp_pubsub/build/cpp_pubsub'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages:/home/roarke/ros2_ws/install/scanner_recorder/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/launch_testing_examples/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_pointcloud_publisher/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_subscriber/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_service/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_publisher/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_client/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_server/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_client/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_guard_conditions/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_executors/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces:/home/roarke/ros2_ws/install/cpp_pubsub:/home/roarke/ros2_ws/install/examples_rclcpp_wait_set:/home/roarke/ros2_ws/install/examples_rclcpp_multithreaded_executor:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_timer:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_subscriber:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_service:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_publisher:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_composition:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_client:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_action_server:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_action_client:/home/roarke/ros2_ws/install/examples_rclcpp_cbg_executor:/home/roarke/ros2_ws/install/examples_rclcpp_async_client:/home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub:/home/roarke/ros2_ws/install/scanner_recorder:/home/roarke/ros2_ws/install/launch_testing_examples:/home/roarke/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/roarke/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/roarke/ros2_ws/install/examples_rclpy_minimal_service:/home/roarke/ros2_ws/install/examples_rclpy_minimal_publisher:/home/roarke/ros2_ws/install/examples_rclpy_minimal_client:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_server:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_client:/home/roarke/ros2_ws/install/examples_rclpy_guard_conditions:/home/roarke/ros2_ws/install/examples_rclpy_executors:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[19.717020] (cpp_pubsub) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[19.724079] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub/lib/cpp_pubsub/talker\n'}
+[19.728546] (cpp_pubsub) StdoutLine: {'line': b'-- Set runtime path of "/home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub/lib/cpp_pubsub/talker" to ""\n'}
+[19.730633] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub/lib/cpp_pubsub/listener\n'}
+[19.740620] (cpp_pubsub) StdoutLine: {'line': b'-- Set runtime path of "/home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub/lib/cpp_pubsub/listener" to ""\n'}
+[19.741015] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub/share/ament_index/resource_index/package_run_dependencies/cpp_pubsub\n'}
+[19.742331] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub/share/ament_index/resource_index/parent_prefix_path/cpp_pubsub\n'}
+[19.742969] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.sh\n'}
+[19.743160] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.dsv\n'}
+[19.743734] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub/share/cpp_pubsub/environment/path.sh\n'}
+[19.743961] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub/share/cpp_pubsub/environment/path.dsv\n'}
+[19.744500] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub/share/cpp_pubsub/local_setup.bash\n'}
+[19.744713] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub/share/cpp_pubsub/local_setup.sh\n'}
+[19.744808] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub/share/cpp_pubsub/local_setup.zsh\n'}
+[19.744889] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub/share/cpp_pubsub/local_setup.dsv\n'}
+[19.746185] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub/share/cpp_pubsub/package.dsv\n'}
+[19.747498] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub/share/ament_index/resource_index/packages/cpp_pubsub\n'}
+[19.747757] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig.cmake\n'}
+[19.747848] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig-version.cmake\n'}
+[19.747930] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub/share/cpp_pubsub/package.xml\n'}
+[19.754051] (cpp_pubsub) CommandEnded: {'returncode': 0}
+[19.755816] (-) TimerEvent: {}
+[19.793327] (cpp_pubsub) JobEnded: {'identifier': 'cpp_pubsub', 'rc': 0}
+[19.795646] (-) EventReactorShutdown: {}

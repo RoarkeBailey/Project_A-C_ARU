@@ -1,0 +1,6 @@
+Invoking command in '/home/roarke/ros2_ws/cpp_pubsub/build/cpp_pubsub': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/roarke/ros2_ws/cpp_pubsub -DCMAKE_INSTALL_PREFIX=/home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub
+Invoked command in '/home/roarke/ros2_ws/cpp_pubsub/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/roarke/ros2_ws/cpp_pubsub -DCMAKE_INSTALL_PREFIX=/home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub
+Invoking command in '/home/roarke/ros2_ws/cpp_pubsub/build/cpp_pubsub': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/roarke/ros2_ws/cpp_pubsub/build/cpp_pubsub -- -j2 -l2
+Invoked command in '/home/roarke/ros2_ws/cpp_pubsub/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/roarke/ros2_ws/cpp_pubsub/build/cpp_pubsub -- -j2 -l2
+Invoking command in '/home/roarke/ros2_ws/cpp_pubsub/build/cpp_pubsub': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/roarke/ros2_ws/cpp_pubsub/build/cpp_pubsub
+Invoked command in '/home/roarke/ros2_ws/cpp_pubsub/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/roarke/ros2_ws/cpp_pubsub/build/cpp_pubsub

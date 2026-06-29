@@ -1,0 +1,572 @@
+[0.000000] (-) TimerEvent: {}
+[0.003738] (tutorial_interfaces) JobQueued: {'identifier': 'tutorial_interfaces', 'dependencies': OrderedDict()}
+[0.003853] (tutorial_interfaces) JobStarted: {'identifier': 'tutorial_interfaces'}
+[0.048755] (tutorial_interfaces) JobProgress: {'identifier': 'tutorial_interfaces', 'progress': 'cmake'}
+[0.054987] (tutorial_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/home/roarke/ros2_ws/tutorial_interfaces', '-DCMAKE_INSTALL_PREFIX=/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces'], 'cwd': '/home/roarke/ros2_ws/tutorial_interfaces/build/tutorial_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'roarke'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/roarke/ros2_ws/install/examples_rclcpp_wait_set/lib:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_composition/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{61c54bbd-c2c6-5271-96e7-009a87ff44bf}'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/roarke'), ('OLDPWD', '/home/roarke/ros2_ws/tutorial_interfaces/srv'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('_colcon_cd_root', '/opt/ros/humble/'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/roarke/ros2_ws/install:/home/roarke/ros2_ws/cpp_pubsub/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'roarke'), ('NAME', 'LAPTOP-RKND41HI'), ('WSL_INTEROP', '/run/WSL/317_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Windows/System32:/mnt/c/Windows:/mnt/c/Windows/System32/wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/MATLAB/R2024a/bin:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/nodejs/:/mnt/c/Users/Roarke/AppData/Roaming/Code/User/globalStorage/bmd.stm32-for-vscode/@xpack-dev-tools/arm-none-eabi-gcc/14.2.1-1.1.1/.content/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/WireGuard/:/mnt/c/Program Files (x86)/ZeroTier/One/:/mnt/c/Users/Roarke/AppData/Local/Programs/Python/Launcher/:/mnt/c/Users/Roarke/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/Roarke/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/Users/Roarke/AppData/Roaming/npm:/mnt/c/Users/Roarke/AppData/Local/Python/bin:/mnt/c/Users/Roarke/AppData/Local/pixi/bin/:/mnt/c/Users/Roarke/.pixi/bin:/snap/bin'), ('WT_SESSION', '0937f8f7-8b27-43cf-bb1f-06e0b8abb422'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/roarke/ros2_ws/install/scanner_recorder:/home/roarke/ros2_ws/install/launch_testing_examples:/home/roarke/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/roarke/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/roarke/ros2_ws/install/examples_rclpy_minimal_service:/home/roarke/ros2_ws/install/examples_rclpy_minimal_publisher:/home/roarke/ros2_ws/install/examples_rclpy_minimal_client:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_server:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_client:/home/roarke/ros2_ws/install/examples_rclpy_guard_conditions:/home/roarke/ros2_ws/install/examples_rclpy_executors:/home/roarke/ros2_ws/install/examples_rclcpp_wait_set:/home/roarke/ros2_ws/install/examples_rclcpp_multithreaded_executor:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_timer:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_subscriber:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_service:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_publisher:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_composition:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_client:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_action_server:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_action_client:/home/roarke/ros2_ws/install/examples_rclcpp_cbg_executor:/home/roarke/ros2_ws/install/examples_rclcpp_async_client:/home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/roarke/ros2_ws/tutorial_interfaces/build/tutorial_interfaces'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/roarke/ros2_ws/install/scanner_recorder/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/launch_testing_examples/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_pointcloud_publisher/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_subscriber/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_service/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_publisher/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_client/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_server/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_client/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_guard_conditions/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_executors/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/roarke/ros2_ws/install/examples_rclcpp_wait_set:/home/roarke/ros2_ws/install/examples_rclcpp_multithreaded_executor:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_timer:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_subscriber:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_service:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_publisher:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_composition:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_client:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_action_server:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_action_client:/home/roarke/ros2_ws/install/examples_rclcpp_cbg_executor:/home/roarke/ros2_ws/install/examples_rclcpp_async_client:/home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub:/home/roarke/ros2_ws/install/scanner_recorder:/home/roarke/ros2_ws/install/launch_testing_examples:/home/roarke/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/roarke/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/roarke/ros2_ws/install/examples_rclpy_minimal_service:/home/roarke/ros2_ws/install/examples_rclpy_minimal_publisher:/home/roarke/ros2_ws/install/examples_rclpy_minimal_client:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_server:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_client:/home/roarke/ros2_ws/install/examples_rclpy_guard_conditions:/home/roarke/ros2_ws/install/examples_rclpy_executors:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[0.099315] (-) TimerEvent: {}
+[0.200881] (-) TimerEvent: {}
+[0.301615] (-) TimerEvent: {}
+[0.402323] (-) TimerEvent: {}
+[0.502893] (-) TimerEvent: {}
+[0.603637] (-) TimerEvent: {}
+[0.673451] (tutorial_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.704149] (-) TimerEvent: {}
+[0.805166] (-) TimerEvent: {}
+[0.905808] (-) TimerEvent: {}
+[1.006655] (-) TimerEvent: {}
+[1.107412] (-) TimerEvent: {}
+[1.208294] (-) TimerEvent: {}
+[1.308915] (-) TimerEvent: {}
+[1.409505] (-) TimerEvent: {}
+[1.510278] (-) TimerEvent: {}
+[1.610979] (-) TimerEvent: {}
+[1.711901] (-) TimerEvent: {}
+[1.812736] (-) TimerEvent: {}
+[1.814558] (tutorial_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.913068] (-) TimerEvent: {}
+[2.013664] (-) TimerEvent: {}
+[2.114371] (-) TimerEvent: {}
+[2.215235] (-) TimerEvent: {}
+[2.316129] (-) TimerEvent: {}
+[2.416777] (-) TimerEvent: {}
+[2.518048] (-) TimerEvent: {}
+[2.546455] (tutorial_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.618385] (-) TimerEvent: {}
+[2.719171] (-) TimerEvent: {}
+[2.820000] (-) TimerEvent: {}
+[2.883642] (tutorial_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.896452] (tutorial_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.912148] (tutorial_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.913874] (tutorial_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.920580] (-) TimerEvent: {}
+[2.922114] (tutorial_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.020793] (-) TimerEvent: {}
+[3.121538] (-) TimerEvent: {}
+[3.223237] (-) TimerEvent: {}
+[3.261822] (tutorial_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.274375] (tutorial_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.274709] (tutorial_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.275570] (tutorial_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.323696] (-) TimerEvent: {}
+[3.339847] (tutorial_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[3.424528] (-) TimerEvent: {}
+[3.525188] (-) TimerEvent: {}
+[3.625864] (-) TimerEvent: {}
+[3.715592] (tutorial_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[3.726151] (-) TimerEvent: {}
+[3.826837] (-) TimerEvent: {}
+[3.928037] (-) TimerEvent: {}
+[4.028967] (-) TimerEvent: {}
+[4.068254] (tutorial_interfaces) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[4.129245] (-) TimerEvent: {}
+[4.229961] (-) TimerEvent: {}
+[4.330724] (-) TimerEvent: {}
+[4.431576] (-) TimerEvent: {}
+[4.532552] (-) TimerEvent: {}
+[4.538046] (tutorial_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[4.570287] (tutorial_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[4.612855] (tutorial_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[4.632707] (-) TimerEvent: {}
+[4.668534] (tutorial_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[4.733028] (-) TimerEvent: {}
+[4.740898] (tutorial_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.833711] (-) TimerEvent: {}
+[4.887238] (tutorial_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[4.934076] (-) TimerEvent: {}
+[5.034712] (-) TimerEvent: {}
+[5.135474] (-) TimerEvent: {}
+[5.236166] (-) TimerEvent: {}
+[5.336796] (-) TimerEvent: {}
+[5.437499] (-) TimerEvent: {}
+[5.538325] (-) TimerEvent: {}
+[5.639138] (-) TimerEvent: {}
+[5.655353] (tutorial_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[5.741038] (-) TimerEvent: {}
+[5.841758] (-) TimerEvent: {}
+[5.942444] (-) TimerEvent: {}
+[6.043203] (-) TimerEvent: {}
+[6.145421] (-) TimerEvent: {}
+[6.246066] (-) TimerEvent: {}
+[6.346835] (-) TimerEvent: {}
+[6.447641] (-) TimerEvent: {}
+[6.548497] (-) TimerEvent: {}
+[6.649101] (-) TimerEvent: {}
+[6.675920] (tutorial_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[6.749413] (-) TimerEvent: {}
+[6.850973] (-) TimerEvent: {}
+[6.952067] (-) TimerEvent: {}
+[7.039720] (tutorial_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[7.053063] (-) TimerEvent: {}
+[7.153850] (-) TimerEvent: {}
+[7.254538] (-) TimerEvent: {}
+[7.307288] (tutorial_interfaces) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[7.320654] (tutorial_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[7.354970] (-) TimerEvent: {}
+[7.456035] (-) TimerEvent: {}
+[7.556743] (-) TimerEvent: {}
+[7.657282] (-) TimerEvent: {}
+[7.758053] (-) TimerEvent: {}
+[7.859134] (-) TimerEvent: {}
+[7.959679] (-) TimerEvent: {}
+[8.060544] (-) TimerEvent: {}
+[8.092279] (tutorial_interfaces) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[8.092676] (tutorial_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[8.092866] (tutorial_interfaces) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[8.093025] (tutorial_interfaces) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[8.140614] (tutorial_interfaces) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[8.160770] (-) TimerEvent: {}
+[8.261445] (-) TimerEvent: {}
+[8.362217] (-) TimerEvent: {}
+[8.462985] (-) TimerEvent: {}
+[8.563888] (-) TimerEvent: {}
+[8.565614] (tutorial_interfaces) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[8.664417] (-) TimerEvent: {}
+[8.720488] (tutorial_interfaces) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[8.721956] (tutorial_interfaces) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/roarke/ros2_ws/tutorial_interfaces/build/tutorial_interfaces/rosidl_generator_c>;$<BUILD_INTERFACE:/home/roarke/ros2_ws/tutorial_interfaces/build/tutorial_interfaces/rosidl_typesupport_fastrtps_c>;$<BUILD_INTERFACE:/home/roarke/ros2_ws/tutorial_interfaces/build/tutorial_interfaces/rosidl_generator_cpp>;$<BUILD_INTERFACE:/home/roarke/ros2_ws/tutorial_interfaces/build/tutorial_interfaces/rosidl_typesupport_fastrtps_cpp>;$<BUILD_INTERFACE:/home/roarke/ros2_ws/tutorial_interfaces/build/tutorial_interfaces/rosidl_typesupport_introspection_c>;$<BUILD_INTERFACE:/home/roarke/ros2_ws/tutorial_interfaces/build/tutorial_interfaces/rosidl_typesupport_introspection_cpp>;/home/roarke/ros2_ws/tutorial_interfaces/build/tutorial_interfaces/rosidl_generator_c;/home/roarke/ros2_ws/tutorial_interfaces/build/tutorial_interfaces/rosidl_generator_py\n'}
+[8.722179] (tutorial_interfaces) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[8.729538] (tutorial_interfaces) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[8.739538] (tutorial_interfaces) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[8.747970] (tutorial_interfaces) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[8.765016] (-) TimerEvent: {}
+[8.775839] (tutorial_interfaces) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[8.776237] (tutorial_interfaces) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[8.783317] (tutorial_interfaces) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[8.797265] (tutorial_interfaces) StdoutLine: {'line': b'-- Configuring done\n'}
+[8.865304] (-) TimerEvent: {}
+[8.965943] (-) TimerEvent: {}
+[8.998679] (tutorial_interfaces) StdoutLine: {'line': b'-- Generating done\n'}
+[9.029605] (tutorial_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/roarke/ros2_ws/tutorial_interfaces/build/tutorial_interfaces\n'}
+[9.051904] (tutorial_interfaces) CommandEnded: {'returncode': 0}
+[9.053242] (tutorial_interfaces) JobProgress: {'identifier': 'tutorial_interfaces', 'progress': 'build'}
+[9.054379] (tutorial_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/roarke/ros2_ws/tutorial_interfaces/build/tutorial_interfaces', '--', '-j2', '-l2'], 'cwd': '/home/roarke/ros2_ws/tutorial_interfaces/build/tutorial_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'roarke'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/roarke/ros2_ws/install/examples_rclcpp_wait_set/lib:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_composition/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{61c54bbd-c2c6-5271-96e7-009a87ff44bf}'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/roarke'), ('OLDPWD', '/home/roarke/ros2_ws/tutorial_interfaces/srv'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('_colcon_cd_root', '/opt/ros/humble/'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/roarke/ros2_ws/install:/home/roarke/ros2_ws/cpp_pubsub/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'roarke'), ('NAME', 'LAPTOP-RKND41HI'), ('WSL_INTEROP', '/run/WSL/317_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Windows/System32:/mnt/c/Windows:/mnt/c/Windows/System32/wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/MATLAB/R2024a/bin:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/nodejs/:/mnt/c/Users/Roarke/AppData/Roaming/Code/User/globalStorage/bmd.stm32-for-vscode/@xpack-dev-tools/arm-none-eabi-gcc/14.2.1-1.1.1/.content/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/WireGuard/:/mnt/c/Program Files (x86)/ZeroTier/One/:/mnt/c/Users/Roarke/AppData/Local/Programs/Python/Launcher/:/mnt/c/Users/Roarke/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/Roarke/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/Users/Roarke/AppData/Roaming/npm:/mnt/c/Users/Roarke/AppData/Local/Python/bin:/mnt/c/Users/Roarke/AppData/Local/pixi/bin/:/mnt/c/Users/Roarke/.pixi/bin:/snap/bin'), ('WT_SESSION', '0937f8f7-8b27-43cf-bb1f-06e0b8abb422'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/roarke/ros2_ws/install/scanner_recorder:/home/roarke/ros2_ws/install/launch_testing_examples:/home/roarke/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/roarke/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/roarke/ros2_ws/install/examples_rclpy_minimal_service:/home/roarke/ros2_ws/install/examples_rclpy_minimal_publisher:/home/roarke/ros2_ws/install/examples_rclpy_minimal_client:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_server:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_client:/home/roarke/ros2_ws/install/examples_rclpy_guard_conditions:/home/roarke/ros2_ws/install/examples_rclpy_executors:/home/roarke/ros2_ws/install/examples_rclcpp_wait_set:/home/roarke/ros2_ws/install/examples_rclcpp_multithreaded_executor:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_timer:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_subscriber:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_service:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_publisher:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_composition:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_client:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_action_server:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_action_client:/home/roarke/ros2_ws/install/examples_rclcpp_cbg_executor:/home/roarke/ros2_ws/install/examples_rclcpp_async_client:/home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/roarke/ros2_ws/tutorial_interfaces/build/tutorial_interfaces'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/roarke/ros2_ws/install/scanner_recorder/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/launch_testing_examples/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_pointcloud_publisher/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_subscriber/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_service/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_publisher/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_client/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_server/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_client/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_guard_conditions/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_executors/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/roarke/ros2_ws/install/examples_rclcpp_wait_set:/home/roarke/ros2_ws/install/examples_rclcpp_multithreaded_executor:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_timer:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_subscriber:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_service:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_publisher:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_composition:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_client:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_action_server:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_action_client:/home/roarke/ros2_ws/install/examples_rclcpp_cbg_executor:/home/roarke/ros2_ws/install/examples_rclcpp_async_client:/home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub:/home/roarke/ros2_ws/install/scanner_recorder:/home/roarke/ros2_ws/install/launch_testing_examples:/home/roarke/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/roarke/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/roarke/ros2_ws/install/examples_rclpy_minimal_service:/home/roarke/ros2_ws/install/examples_rclpy_minimal_publisher:/home/roarke/ros2_ws/install/examples_rclpy_minimal_client:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_server:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_client:/home/roarke/ros2_ws/install/examples_rclpy_guard_conditions:/home/roarke/ros2_ws/install/examples_rclpy_executors:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[9.066349] (-) TimerEvent: {}
+[9.165315] (tutorial_interfaces) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[9.168570] (-) TimerEvent: {}
+[9.201128] (tutorial_interfaces) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[9.268714] (-) TimerEvent: {}
+[9.369262] (-) TimerEvent: {}
+[9.472568] (-) TimerEvent: {}
+[9.573098] (-) TimerEvent: {}
+[9.673686] (-) TimerEvent: {}
+[9.774316] (-) TimerEvent: {}
+[9.874964] (-) TimerEvent: {}
+[9.894947] (tutorial_interfaces) StdoutLine: {'line': b'[  4%] Built target tutorial_interfaces__rs\n'}
+[9.960892] (tutorial_interfaces) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[9.975334] (-) TimerEvent: {}
+[10.076106] (-) TimerEvent: {}
+[10.176831] (-) TimerEvent: {}
+[10.280901] (-) TimerEvent: {}
+[10.288746] (tutorial_interfaces) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/tutorial_interfaces__rosidl_generator_c.dir/flags.make' has modification time 1.1 s in the future\n"}
+[10.306017] (tutorial_interfaces) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/tutorial_interfaces__rosidl_generator_c.dir/rosidl_generator_c/tutorial_interfaces/msg/detail/num__functions.c.o\x1b[0m\n'}
+[10.381085] (-) TimerEvent: {}
+[10.484576] (-) TimerEvent: {}
+[10.484881] (tutorial_interfaces) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/tutorial_interfaces__rosidl_generator_c.dir/rosidl_generator_c/tutorial_interfaces/msg/detail/sphere__functions.c.o\x1b[0m\n'}
+[10.584721] (-) TimerEvent: {}
+[10.633061] (tutorial_interfaces) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/tutorial_interfaces__rosidl_generator_c.dir/rosidl_generator_c/tutorial_interfaces/srv/detail/add_three_ints__functions.c.o\x1b[0m\n'}
+[10.684908] (-) TimerEvent: {}
+[10.758024] (tutorial_interfaces) StdoutLine: {'line': b'[ 14%] \x1b[32m\x1b[1mLinking C shared library libtutorial_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[10.785177] (-) TimerEvent: {}
+[10.885812] (-) TimerEvent: {}
+[10.976402] (tutorial_interfaces) StdoutLine: {'line': b'[ 14%] Built target tutorial_interfaces__cpp\n'}
+[10.983446] (tutorial_interfaces) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/ament_cmake_python_copy_tutorial_interfaces.dir/progress.make' has modification time 0.61 s in the future\n"}
+[10.988529] (-) TimerEvent: {}
+[11.009186] (tutorial_interfaces) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[11.013157] (tutorial_interfaces) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/ament_cmake_python_copy_tutorial_interfaces.dir/progress.make' has modification time 0.58 s in the future\n"}
+[11.018084] (tutorial_interfaces) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[11.039116] (tutorial_interfaces) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[11.044812] (tutorial_interfaces) StdoutLine: {'line': b'[ 14%] Built target tutorial_interfaces__rosidl_generator_c\n'}
+[11.049275] (tutorial_interfaces) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/tutorial_interfaces__rosidl_typesupport_fastrtps_c.dir/flags.make' has modification time 0.41 s in the future\n"}
+[11.060805] (tutorial_interfaces) StdoutLine: {'line': b'[ 14%] Built target ament_cmake_python_copy_tutorial_interfaces\n'}
+[11.071841] (tutorial_interfaces) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/tutorial_interfaces__rosidl_typesupport_fastrtps_cpp.dir/flags.make' has modification time 0.4 s in the future\n"}
+[11.075587] (tutorial_interfaces) StdoutLine: {'line': b'[ 16%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[11.092663] (-) TimerEvent: {}
+[11.095443] (tutorial_interfaces) StdoutLine: {'line': b'[ 18%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[11.192835] (-) TimerEvent: {}
+[11.293402] (-) TimerEvent: {}
+[11.393952] (-) TimerEvent: {}
+[11.496480] (-) TimerEvent: {}
+[11.596928] (-) TimerEvent: {}
+[11.697482] (-) TimerEvent: {}
+[11.798181] (-) TimerEvent: {}
+[11.857364] (tutorial_interfaces) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[11.867627] (tutorial_interfaces) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[11.883157] (tutorial_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/tutorial_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/tutorial_interfaces/msg/detail/num__type_support_c.cpp.o\x1b[0m\n'}
+[11.892745] (tutorial_interfaces) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/tutorial_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/tutorial_interfaces/msg/detail/dds_fastrtps/num__type_support.cpp.o\x1b[0m\n'}
+[11.898638] (-) TimerEvent: {}
+[11.999529] (-) TimerEvent: {}
+[12.100756] (-) TimerEvent: {}
+[12.204176] (-) TimerEvent: {}
+[12.308675] (-) TimerEvent: {}
+[12.409203] (-) TimerEvent: {}
+[12.509776] (-) TimerEvent: {}
+[12.610482] (-) TimerEvent: {}
+[12.711188] (-) TimerEvent: {}
+[12.730104] (tutorial_interfaces) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/tutorial_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/tutorial_interfaces/msg/detail/sphere__type_support_c.cpp.o\x1b[0m\n'}
+[12.811628] (-) TimerEvent: {}
+[12.836148] (tutorial_interfaces) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/tutorial_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/tutorial_interfaces/msg/detail/dds_fastrtps/sphere__type_support.cpp.o\x1b[0m\n'}
+[12.912088] (-) TimerEvent: {}
+[13.012690] (-) TimerEvent: {}
+[13.116628] (-) TimerEvent: {}
+[13.217352] (-) TimerEvent: {}
+[13.317987] (-) TimerEvent: {}
+[13.403403] (tutorial_interfaces) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/tutorial_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/tutorial_interfaces/srv/detail/add_three_ints__type_support_c.cpp.o\x1b[0m\n'}
+[13.418318] (-) TimerEvent: {}
+[13.520786] (-) TimerEvent: {}
+[13.621469] (-) TimerEvent: {}
+[13.658616] (tutorial_interfaces) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/tutorial_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/tutorial_interfaces/srv/detail/dds_fastrtps/add_three_ints__type_support.cpp.o\x1b[0m\n'}
+[13.724580] (-) TimerEvent: {}
+[13.825054] (-) TimerEvent: {}
+[13.925590] (-) TimerEvent: {}
+[14.026534] (-) TimerEvent: {}
+[14.132770] (-) TimerEvent: {}
+[14.134382] (tutorial_interfaces) StdoutLine: {'line': b'[ 33%] \x1b[32m\x1b[1mLinking CXX shared library libtutorial_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[14.233019] (-) TimerEvent: {}
+[14.334120] (-) TimerEvent: {}
+[14.436816] (-) TimerEvent: {}
+[14.537312] (-) TimerEvent: {}
+[14.553973] (tutorial_interfaces) StdoutLine: {'line': b'[ 33%] Built target tutorial_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[14.559898] (tutorial_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[32m\x1b[1mLinking CXX shared library libtutorial_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[14.579807] (tutorial_interfaces) StdoutLine: {'line': b'[ 37%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[14.637554] (-) TimerEvent: {}
+[14.738283] (-) TimerEvent: {}
+[14.839004] (-) TimerEvent: {}
+[14.939728] (-) TimerEvent: {}
+[15.002563] (tutorial_interfaces) StdoutLine: {'line': b'[ 37%] Built target tutorial_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[15.026963] (tutorial_interfaces) StdoutLine: {'line': b'[ 39%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[15.040182] (-) TimerEvent: {}
+[15.144904] (-) TimerEvent: {}
+[15.246438] (-) TimerEvent: {}
+[15.347172] (-) TimerEvent: {}
+[15.437898] (tutorial_interfaces) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding C object CMakeFiles/tutorial_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/tutorial_interfaces/msg/detail/num__type_support.c.o\x1b[0m\n'}
+[15.448392] (-) TimerEvent: {}
+[15.542181] (tutorial_interfaces) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding C object CMakeFiles/tutorial_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/tutorial_interfaces/msg/detail/sphere__type_support.c.o\x1b[0m\n'}
+[15.552735] (-) TimerEvent: {}
+[15.624332] (tutorial_interfaces) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding C object CMakeFiles/tutorial_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/tutorial_interfaces/srv/detail/add_three_ints__type_support.c.o\x1b[0m\n'}
+[15.650341] (tutorial_interfaces) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/tutorial_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/tutorial_interfaces/msg/num__type_support.cpp.o\x1b[0m\n'}
+[15.652864] (-) TimerEvent: {}
+[15.714284] (tutorial_interfaces) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking C shared library libtutorial_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[15.730350] (tutorial_interfaces) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/tutorial_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/tutorial_interfaces/msg/sphere__type_support.cpp.o\x1b[0m\n'}
+[15.753051] (-) TimerEvent: {}
+[15.814413] (tutorial_interfaces) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/tutorial_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/tutorial_interfaces/srv/add_three_ints__type_support.cpp.o\x1b[0m\n'}
+[15.853287] (-) TimerEvent: {}
+[15.909995] (tutorial_interfaces) StdoutLine: {'line': b'[ 56%] \x1b[32m\x1b[1mLinking CXX shared library libtutorial_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[15.953570] (-) TimerEvent: {}
+[15.963887] (tutorial_interfaces) StdoutLine: {'line': b'[ 56%] Built target tutorial_interfaces__rosidl_typesupport_introspection_c\n'}
+[15.994050] (tutorial_interfaces) StdoutLine: {'line': b'[ 58%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[16.053904] (-) TimerEvent: {}
+[16.156494] (-) TimerEvent: {}
+[16.207599] (tutorial_interfaces) StdoutLine: {'line': b'[ 58%] Built target tutorial_interfaces__rosidl_typesupport_c\n'}
+[16.233389] (tutorial_interfaces) StdoutLine: {'line': b'[ 60%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[16.256672] (-) TimerEvent: {}
+[16.360604] (-) TimerEvent: {}
+[16.461153] (-) TimerEvent: {}
+[16.561826] (-) TimerEvent: {}
+[16.662411] (-) TimerEvent: {}
+[16.747324] (tutorial_interfaces) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/tutorial_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/tutorial_interfaces/msg/detail/num__type_support.cpp.o\x1b[0m\n'}
+[16.762775] (-) TimerEvent: {}
+[16.814485] (tutorial_interfaces) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/tutorial_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/tutorial_interfaces/msg/num__type_support.cpp.o\x1b[0m\n'}
+[16.863125] (-) TimerEvent: {}
+[16.968871] (-) TimerEvent: {}
+[17.069424] (-) TimerEvent: {}
+[17.170082] (-) TimerEvent: {}
+[17.270932] (-) TimerEvent: {}
+[17.371664] (-) TimerEvent: {}
+[17.419856] (tutorial_interfaces) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/tutorial_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/tutorial_interfaces/msg/sphere__type_support.cpp.o\x1b[0m\n'}
+[17.472691] (-) TimerEvent: {}
+[17.552752] (tutorial_interfaces) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/tutorial_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/tutorial_interfaces/msg/detail/sphere__type_support.cpp.o\x1b[0m\n'}
+[17.576640] (-) TimerEvent: {}
+[17.677138] (-) TimerEvent: {}
+[17.777692] (-) TimerEvent: {}
+[17.878340] (-) TimerEvent: {}
+[17.962073] (tutorial_interfaces) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/tutorial_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/tutorial_interfaces/srv/add_three_ints__type_support.cpp.o\x1b[0m\n'}
+[17.980539] (-) TimerEvent: {}
+[18.081049] (-) TimerEvent: {}
+[18.184363] (-) TimerEvent: {}
+[18.284904] (-) TimerEvent: {}
+[18.329297] (tutorial_interfaces) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/tutorial_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/tutorial_interfaces/srv/detail/add_three_ints__type_support.cpp.o\x1b[0m\n'}
+[18.385083] (-) TimerEvent: {}
+[18.476898] (tutorial_interfaces) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX shared library libtutorial_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[18.485248] (-) TimerEvent: {}
+[18.587495] (-) TimerEvent: {}
+[18.688506] (-) TimerEvent: {}
+[18.795029] (-) TimerEvent: {}
+[18.795514] (tutorial_interfaces) StdoutLine: {'line': b'[ 75%] Built target tutorial_interfaces__rosidl_typesupport_cpp\n'}
+[18.895361] (-) TimerEvent: {}
+[18.996136] (-) TimerEvent: {}
+[19.096689] (-) TimerEvent: {}
+[19.156433] (tutorial_interfaces) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX shared library libtutorial_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[19.196869] (-) TimerEvent: {}
+[19.297542] (-) TimerEvent: {}
+[19.364353] (tutorial_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[19.365620] (tutorial_interfaces) StdoutLine: {'line': b'creating tutorial_interfaces.egg-info\n'}
+[19.367381] (tutorial_interfaces) StdoutLine: {'line': b'writing tutorial_interfaces.egg-info/PKG-INFO\n'}
+[19.368286] (tutorial_interfaces) StdoutLine: {'line': b'writing dependency_links to tutorial_interfaces.egg-info/dependency_links.txt\n'}
+[19.369961] (tutorial_interfaces) StdoutLine: {'line': b'writing top-level names to tutorial_interfaces.egg-info/top_level.txt\n'}
+[19.370732] (tutorial_interfaces) StdoutLine: {'line': b"writing manifest file 'tutorial_interfaces.egg-info/SOURCES.txt'\n"}
+[19.378814] (tutorial_interfaces) StdoutLine: {'line': b"reading manifest file 'tutorial_interfaces.egg-info/SOURCES.txt'\n"}
+[19.379154] (tutorial_interfaces) StdoutLine: {'line': b"writing manifest file 'tutorial_interfaces.egg-info/SOURCES.txt'\n"}
+[19.397815] (-) TimerEvent: {}
+[19.452815] (tutorial_interfaces) StdoutLine: {'line': b'[ 77%] Built target ament_cmake_python_build_tutorial_interfaces_egg\n'}
+[19.487484] (tutorial_interfaces) StdoutLine: {'line': b'[ 77%] Built target tutorial_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[19.498146] (-) TimerEvent: {}
+[19.540088] (tutorial_interfaces) StdoutLine: {'line': b'[ 77%] Built target tutorial_interfaces\n'}
+[19.592585] (tutorial_interfaces) StdoutLine: {'line': b'[ 79%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[19.598552] (-) TimerEvent: {}
+[19.699807] (-) TimerEvent: {}
+[19.801431] (-) TimerEvent: {}
+[19.903541] (-) TimerEvent: {}
+[20.004513] (-) TimerEvent: {}
+[20.106228] (-) TimerEvent: {}
+[20.207238] (-) TimerEvent: {}
+[20.310507] (-) TimerEvent: {}
+[20.411722] (-) TimerEvent: {}
+[20.516695] (-) TimerEvent: {}
+[20.617398] (-) TimerEvent: {}
+[20.617900] (tutorial_interfaces) StdoutLine: {'line': b'[ 79%] Built target tutorial_interfaces__py\n'}
+[20.677286] (tutorial_interfaces) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding C object CMakeFiles/tutorial_interfaces__rosidl_generator_py.dir/rosidl_generator_py/tutorial_interfaces/msg/_sphere_s.c.o\x1b[0m\n'}
+[20.677719] (tutorial_interfaces) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/tutorial_interfaces__rosidl_generator_py.dir/rosidl_generator_py/tutorial_interfaces/msg/_num_s.c.o\x1b[0m\n'}
+[20.717535] (-) TimerEvent: {}
+[20.820886] (-) TimerEvent: {}
+[20.921916] (-) TimerEvent: {}
+[21.003496] (tutorial_interfaces) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/tutorial_interfaces__rosidl_generator_py.dir/rosidl_generator_py/tutorial_interfaces/srv/_add_three_ints_s.c.o\x1b[0m\n'}
+[21.022268] (-) TimerEvent: {}
+[21.123129] (-) TimerEvent: {}
+[21.216136] (tutorial_interfaces) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/tutorial_interfaces/libtutorial_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[21.223640] (-) TimerEvent: {}
+[21.324636] (-) TimerEvent: {}
+[21.425200] (-) TimerEvent: {}
+[21.479558] (tutorial_interfaces) StdoutLine: {'line': b'[ 87%] Built target tutorial_interfaces__rosidl_generator_py\n'}
+[21.528625] (-) TimerEvent: {}
+[21.531237] (tutorial_interfaces) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/tutorial_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/tutorial_interfaces/_tutorial_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[21.533606] (tutorial_interfaces) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/tutorial_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/tutorial_interfaces/_tutorial_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[21.628805] (-) TimerEvent: {}
+[21.730272] (-) TimerEvent: {}
+[21.794276] (tutorial_interfaces) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/tutorial_interfaces/tutorial_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[21.794650] (tutorial_interfaces) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/tutorial_interfaces/tutorial_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[21.830566] (-) TimerEvent: {}
+[21.936689] (-) TimerEvent: {}
+[21.994864] (tutorial_interfaces) StdoutLine: {'line': b'[ 95%] Built target tutorial_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[21.999960] (tutorial_interfaces) StdoutLine: {'line': b'[ 95%] Built target tutorial_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[22.036961] (-) TimerEvent: {}
+[22.048021] (tutorial_interfaces) StdoutLine: {'line': b'[ 97%] \x1b[32mBuilding C object CMakeFiles/tutorial_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/tutorial_interfaces/_tutorial_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[22.137264] (-) TimerEvent: {}
+[22.238011] (-) TimerEvent: {}
+[22.277887] (tutorial_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/tutorial_interfaces/tutorial_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[22.338333] (-) TimerEvent: {}
+[22.439196] (-) TimerEvent: {}
+[22.503835] (tutorial_interfaces) StdoutLine: {'line': b'[100%] Built target tutorial_interfaces__rosidl_typesupport_c__pyext\n'}
+[22.532925] (tutorial_interfaces) CommandEnded: {'returncode': 0}
+[22.534409] (tutorial_interfaces) JobProgress: {'identifier': 'tutorial_interfaces', 'progress': 'install'}
+[22.539700] (-) TimerEvent: {}
+[22.558865] (tutorial_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/roarke/ros2_ws/tutorial_interfaces/build/tutorial_interfaces'], 'cwd': '/home/roarke/ros2_ws/tutorial_interfaces/build/tutorial_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'roarke'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/roarke/ros2_ws/install/examples_rclcpp_wait_set/lib:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_composition/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{61c54bbd-c2c6-5271-96e7-009a87ff44bf}'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/roarke'), ('OLDPWD', '/home/roarke/ros2_ws/tutorial_interfaces/srv'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('_colcon_cd_root', '/opt/ros/humble/'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/roarke/ros2_ws/install:/home/roarke/ros2_ws/cpp_pubsub/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'roarke'), ('NAME', 'LAPTOP-RKND41HI'), ('WSL_INTEROP', '/run/WSL/317_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Windows/System32:/mnt/c/Windows:/mnt/c/Windows/System32/wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/MATLAB/R2024a/bin:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/nodejs/:/mnt/c/Users/Roarke/AppData/Roaming/Code/User/globalStorage/bmd.stm32-for-vscode/@xpack-dev-tools/arm-none-eabi-gcc/14.2.1-1.1.1/.content/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/WireGuard/:/mnt/c/Program Files (x86)/ZeroTier/One/:/mnt/c/Users/Roarke/AppData/Local/Programs/Python/Launcher/:/mnt/c/Users/Roarke/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/Roarke/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/Users/Roarke/AppData/Roaming/npm:/mnt/c/Users/Roarke/AppData/Local/Python/bin:/mnt/c/Users/Roarke/AppData/Local/pixi/bin/:/mnt/c/Users/Roarke/.pixi/bin:/snap/bin'), ('WT_SESSION', '0937f8f7-8b27-43cf-bb1f-06e0b8abb422'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/roarke/ros2_ws/install/scanner_recorder:/home/roarke/ros2_ws/install/launch_testing_examples:/home/roarke/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/roarke/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/roarke/ros2_ws/install/examples_rclpy_minimal_service:/home/roarke/ros2_ws/install/examples_rclpy_minimal_publisher:/home/roarke/ros2_ws/install/examples_rclpy_minimal_client:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_server:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_client:/home/roarke/ros2_ws/install/examples_rclpy_guard_conditions:/home/roarke/ros2_ws/install/examples_rclpy_executors:/home/roarke/ros2_ws/install/examples_rclcpp_wait_set:/home/roarke/ros2_ws/install/examples_rclcpp_multithreaded_executor:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_timer:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_subscriber:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_service:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_publisher:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_composition:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_client:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_action_server:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_action_client:/home/roarke/ros2_ws/install/examples_rclcpp_cbg_executor:/home/roarke/ros2_ws/install/examples_rclcpp_async_client:/home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/roarke/ros2_ws/tutorial_interfaces/build/tutorial_interfaces'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/roarke/ros2_ws/install/scanner_recorder/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/launch_testing_examples/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_pointcloud_publisher/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_subscriber/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_service/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_publisher/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_client/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_server/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_client/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_guard_conditions/lib/python3.10/site-packages:/home/roarke/ros2_ws/install/examples_rclpy_executors/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/roarke/ros2_ws/install/examples_rclcpp_wait_set:/home/roarke/ros2_ws/install/examples_rclcpp_multithreaded_executor:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_timer:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_subscriber:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_service:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_publisher:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_composition:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_client:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_action_server:/home/roarke/ros2_ws/install/examples_rclcpp_minimal_action_client:/home/roarke/ros2_ws/install/examples_rclcpp_cbg_executor:/home/roarke/ros2_ws/install/examples_rclcpp_async_client:/home/roarke/ros2_ws/cpp_pubsub/install/cpp_pubsub:/home/roarke/ros2_ws/install/scanner_recorder:/home/roarke/ros2_ws/install/launch_testing_examples:/home/roarke/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/roarke/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/roarke/ros2_ws/install/examples_rclpy_minimal_service:/home/roarke/ros2_ws/install/examples_rclpy_minimal_publisher:/home/roarke/ros2_ws/install/examples_rclpy_minimal_client:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_server:/home/roarke/ros2_ws/install/examples_rclpy_minimal_action_client:/home/roarke/ros2_ws/install/examples_rclpy_guard_conditions:/home/roarke/ros2_ws/install/examples_rclpy_executors:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[22.576775] (tutorial_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[22.582011] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/ament_index/resource_index/rosidl_interfaces/tutorial_interfaces\n'}
+[22.582537] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces\n'}
+[22.586548] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv\n'}
+[22.587628] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail\n'}
+[22.588831] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__functions.h\n'}
+[22.589156] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__functions.c\n'}
+[22.589490] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__struct.h\n'}
+[22.589904] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__type_support.h\n'}
+[22.590270] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/add_three_ints.h\n'}
+[22.590634] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg\n'}
+[22.591821] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/num.h\n'}
+[22.592240] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail\n'}
+[22.593466] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__type_support.h\n'}
+[22.593741] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__struct.h\n'}
+[22.594146] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__functions.h\n'}
+[22.594538] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__type_support.h\n'}
+[22.595025] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__struct.h\n'}
+[22.595407] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__functions.c\n'}
+[22.595794] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__functions.h\n'}
+[22.596192] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__functions.c\n'}
+[22.596588] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/sphere.h\n'}
+[22.597028] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[22.599543] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/environment/library_path.sh\n'}
+[22.599886] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/environment/library_path.dsv\n'}
+[22.601612] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_generator_c.so\n'}
+[22.602415] (tutorial_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_generator_c.so" to ""\n'}
+[22.602654] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces\n'}
+[22.602829] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv\n'}
+[22.602914] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail\n'}
+[22.602995] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__rosidl_typesupport_fastrtps_c.h\n'}
+[22.603118] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg\n'}
+[22.603255] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail\n'}
+[22.603393] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__rosidl_typesupport_fastrtps_c.h\n'}
+[22.604123] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__rosidl_typesupport_fastrtps_c.h\n'}
+[22.604681] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[22.605225] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[22.606059] (tutorial_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[22.606313] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces\n'}
+[22.606458] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv\n'}
+[22.606539] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail\n'}
+[22.606619] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__traits.hpp\n'}
+[22.606941] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__builder.hpp\n'}
+[22.607349] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__type_support.hpp\n'}
+[22.607726] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__struct.hpp\n'}
+[22.608152] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/add_three_ints.hpp\n'}
+[22.608502] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg\n'}
+[22.608749] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[22.608986] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail\n'}
+[22.609150] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__builder.hpp\n'}
+[22.609784] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__type_support.hpp\n'}
+[22.610147] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__type_support.hpp\n'}
+[22.610522] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__traits.hpp\n'}
+[22.610906] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__traits.hpp\n'}
+[22.611273] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__struct.hpp\n'}
+[22.611900] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__builder.hpp\n'}
+[22.612446] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__struct.hpp\n'}
+[22.613150] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/num.hpp\n'}
+[22.613479] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/sphere.hpp\n'}
+[22.614053] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces\n'}
+[22.614268] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv\n'}
+[22.614357] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail\n'}
+[22.614489] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/dds_fastrtps\n'}
+[22.615588] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[22.616065] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg\n'}
+[22.616310] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail\n'}
+[22.616400] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/dds_fastrtps\n'}
+[22.617525] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[22.617902] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[22.618315] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[22.618996] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[22.619888] (tutorial_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[22.620138] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces\n'}
+[22.620289] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv\n'}
+[22.620374] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail\n'}
+[22.620482] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__rosidl_typesupport_introspection_c.h\n'}
+[22.620656] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__type_support.c\n'}
+[22.621258] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg\n'}
+[22.621498] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail\n'}
+[22.621588] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__rosidl_typesupport_introspection_c.h\n'}
+[22.621724] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__type_support.c\n'}
+[22.622173] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__type_support.c\n'}
+[22.622919] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__rosidl_typesupport_introspection_c.h\n'}
+[22.623242] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[22.623961] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[22.624981] (tutorial_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[22.625191] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_typesupport_c.so\n'}
+[22.626010] (tutorial_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[22.626385] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces\n'}
+[22.626501] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv\n'}
+[22.626583] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail\n'}
+[22.626664] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__type_support.cpp\n'}
+[22.626793] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__rosidl_typesupport_introspection_cpp.hpp\n'}
+[22.627188] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg\n'}
+[22.627394] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail\n'}
+[22.627490] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__type_support.cpp\n'}
+[22.627977] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__type_support.cpp\n'}
+[22.628355] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__rosidl_typesupport_introspection_cpp.hpp\n'}
+[22.629255] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__rosidl_typesupport_introspection_cpp.hpp\n'}
+[22.630050] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[22.631251] (tutorial_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[22.631536] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_typesupport_cpp.so\n'}
+[22.632452] (tutorial_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[22.632669] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/environment/pythonpath.sh\n'}
+[22.633128] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/environment/pythonpath.dsv\n'}
+[22.633527] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces-0.0.0-py3.10.egg-info\n'}
+[22.638529] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[22.638859] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[22.639074] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[22.639438] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[22.639821] (-) TimerEvent: {}
+[22.640142] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces\n'}
+[22.641838] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/tutorial_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[22.642165] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/libtutorial_interfaces__rosidl_generator_py.so\n'}
+[22.642593] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/tutorial_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[22.643330] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/_tutorial_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[22.643966] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/__init__.py\n'}
+[22.644312] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/tutorial_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[22.644747] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/srv\n'}
+[22.646223] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/srv/__init__.py\n'}
+[22.646679] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/srv/_add_three_ints.py\n'}
+[22.647134] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/srv/_add_three_ints_s.c\n'}
+[22.647545] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/msg\n'}
+[22.649079] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/msg/_sphere.py\n'}
+[22.649487] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/msg/_num.py\n'}
+[22.649882] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/msg/__init__.py\n'}
+[22.650247] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/msg/_sphere_s.c\n'}
+[22.650684] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/msg/_num_s.c\n'}
+[22.651079] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/_tutorial_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[22.651490] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/_tutorial_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[22.740467] (-) TimerEvent: {}
+[22.749812] (tutorial_interfaces) StdoutLine: {'line': b"Listing '/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces'...\n"}
+[22.750591] (tutorial_interfaces) StdoutLine: {'line': b"Compiling '/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/__init__.py'...\n"}
+[22.750712] (tutorial_interfaces) StdoutLine: {'line': b"Listing '/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/msg'...\n"}
+[22.750796] (tutorial_interfaces) StdoutLine: {'line': b"Compiling '/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/msg/__init__.py'...\n"}
+[22.750877] (tutorial_interfaces) StdoutLine: {'line': b"Compiling '/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/msg/_num.py'...\n"}
+[22.750955] (tutorial_interfaces) StdoutLine: {'line': b"Compiling '/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/msg/_sphere.py'...\n"}
+[22.751034] (tutorial_interfaces) StdoutLine: {'line': b"Listing '/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/srv'...\n"}
+[22.751111] (tutorial_interfaces) StdoutLine: {'line': b"Compiling '/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/srv/__init__.py'...\n"}
+[22.751189] (tutorial_interfaces) StdoutLine: {'line': b"Compiling '/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/srv/_add_three_ints.py'...\n"}
+[22.760290] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/tutorial_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[22.760989] (tutorial_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/tutorial_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[22.761450] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/tutorial_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[22.762243] (tutorial_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/tutorial_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[22.762712] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/tutorial_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[22.763636] (tutorial_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/tutorial_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[22.763929] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_generator_py.so\n'}
+[22.767747] (tutorial_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_generator_py.so" to ""\n'}
+[22.768945] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/ament_index/resource_index/rust_packages/tutorial_interfaces\n'}
+[22.769367] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/rust\n'}
+[22.770473] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/rust/Cargo.toml\n'}
+[22.770859] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/rust/src\n'}
+[22.771969] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/rust/src/lib.rs\n'}
+[22.772384] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/rust/src/srv.rs\n'}
+[22.773193] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/rust/src/msg.rs\n'}
+[22.773598] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/rust/src/srv\n'}
+[22.774918] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/rust/src/srv/rmw.rs\n'}
+[22.775351] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/rust/src/msg\n'}
+[22.776440] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/rust/src/msg/rmw.rs\n'}
+[22.776873] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/rust/build.rs\n'}
+[22.778744] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/msg/Num.idl\n'}
+[22.779125] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/msg/Sphere.idl\n'}
+[22.780883] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/srv/AddThreeInts.idl\n'}
+[22.781716] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/msg/Num.msg\n'}
+[22.782185] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/msg/Sphere.msg\n'}
+[22.782765] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/srv/AddThreeInts.srv\n'}
+[22.783217] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/srv/AddThreeInts_Request.msg\n'}
+[22.783629] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/srv/AddThreeInts_Response.msg\n'}
+[22.785241] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/ament_index/resource_index/package_run_dependencies/tutorial_interfaces\n'}
+[22.787195] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/ament_index/resource_index/parent_prefix_path/tutorial_interfaces\n'}
+[22.787602] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/environment/ament_prefix_path.sh\n'}
+[22.787873] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/environment/ament_prefix_path.dsv\n'}
+[22.788251] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/environment/path.sh\n'}
+[22.788825] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/environment/path.dsv\n'}
+[22.789270] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/local_setup.bash\n'}
+[22.789892] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/local_setup.sh\n'}
+[22.790538] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/local_setup.zsh\n'}
+[22.790935] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/local_setup.dsv\n'}
+[22.791353] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/package.dsv\n'}
+[22.792953] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/ament_index/resource_index/packages/tutorial_interfaces\n'}
+[22.794406] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/export_tutorial_interfaces__rosidl_generator_cExport.cmake\n'}
+[22.794969] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/export_tutorial_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[22.795334] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/export_tutorial_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[22.795653] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/export_tutorial_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[22.796488] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/export_tutorial_interfaces__rosidl_generator_cppExport.cmake\n'}
+[22.796924] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/export_tutorial_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[22.797603] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/export_tutorial_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[22.798185] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/tutorial_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[22.798697] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/tutorial_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[22.799168] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/tutorial_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[22.799994] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/tutorial_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[22.801688] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/tutorial_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[22.802325] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/tutorial_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[22.802773] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/tutorial_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[22.803267] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/tutorial_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[22.803727] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/export_tutorial_interfaces__rosidl_generator_pyExport.cmake\n'}
+[22.804179] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/export_tutorial_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[22.804634] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[22.805068] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[22.805497] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[22.806013] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[22.806446] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[22.806868] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[22.807266] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[22.808026] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/tutorial_interfacesConfig.cmake\n'}
+[22.808271] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/cmake/tutorial_interfacesConfig-version.cmake\n'}
+[22.808716] (tutorial_interfaces) StdoutLine: {'line': b'-- Installing: /home/roarke/ros2_ws/tutorial_interfaces/install/tutorial_interfaces/share/tutorial_interfaces/package.xml\n'}
+[22.815288] (tutorial_interfaces) CommandEnded: {'returncode': 0}
+[22.841541] (-) TimerEvent: {}
+[22.883564] (tutorial_interfaces) JobEnded: {'identifier': 'tutorial_interfaces', 'rc': 0}
+[22.886436] (-) EventReactorShutdown: {}
