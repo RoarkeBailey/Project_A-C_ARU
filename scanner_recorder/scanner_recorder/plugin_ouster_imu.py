@@ -1,24 +1,21 @@
 from .plugin_base import SensorPlugin
 
-class GPSPlugin(SensorPlugin):
-    """
-    Plugin for GPS/GNSS sensor.
-    Falls back to mock data if hardware is not available.
-    """
+class OusterImuPlugin(SensorPlugin):
+    """Plugin for the Ouster LiDAR's built-in IMU (separate from the point cloud)."""
 
     def topic_name(self) -> str:
-        return "/gps/fix"
+        return "/ouster/imu"
 
     def message_type(self) -> str:
-        return "sensor_msgs/NavSatFix"
+        return "sensor_msgs/Imu"
 
     def expected_rate_hz(self) -> float:
-        return 10.0
+        return 42.4  # observed in week1_bag: 3558 msgs / 83.8s
 
     def metadata(self) -> dict:
         return {
-            "sensor": "GPS",
-            "type": "GNSS",
+            "sensor": "Ouster IMU",
+            "type": "IMU",
             "topic": self.topic_name(),
             "expected_rate_hz": self.expected_rate_hz(),
         }

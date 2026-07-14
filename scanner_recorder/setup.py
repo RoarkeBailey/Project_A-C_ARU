@@ -13,8 +13,8 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='talin',
-    maintainer_email='talins.stuff@gmail.com',
+    maintainer='roarke',
+    maintainer_email='baileyroarke@gmail.com',
     description='TODO: Package description',
     license='TODO: License declaration',
     extras_require={

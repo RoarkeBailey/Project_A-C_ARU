@@ -1,14 +1,23 @@
 import rclpy
 from rclpy.node import Node
+from rclpy.serialization import serialize_message
 from datetime import datetime
 import json
 import os
 
 from mcap.writer import Writer
-from .plugin_fairy import FairyLiDARPlugin
-from .plugin_zed import ZEDCameraPlugin
-from .plugin_imu import IMUPlugin
-from .plugin_gps import GPSPlugin
+from .msgdef_utils import build_msgdef, import_message_class
+from .plugin_ouster_lidar import OusterLidarPlugin
+from .plugin_ouster_imu import OusterImuPlugin
+from .plugin_zed_imu import ZedImuPlugin
+from .plugin_zed_image import ZedImagePlugin
+from .plugin_zed_camera_info import ZedCameraInfoPlugin
+from .plugin_tf import TFPlugin, TFStaticPlugin
+# plugin_fairy, plugin_zed, and plugin_gps are not imported here - the real
+# Orin publishes an Ouster LiDAR (not the Robosense Fairy from the original
+# brief) and compressed/split ZED topics (not plugin_zed.py's raw-image,
+# index-0/1/2 assumption). plugin_gps.py is kept for when GPS hardware is
+# actually live - week1_bag has nothing on a GPS topic yet.
 
 class RecorderNode(Node):
     def __init__(self):
@@ -24,15 +33,21 @@ class RecorderNode(Node):
             "notes": "",
         }
 
-        # Load plugins
+        # Load plugins - one instance per real topic seen in week1_bag.
         self.plugins = [
-            FairyLiDARPlugin(),
-	    ZEDCameraPlugin(0),
-	    ZEDCameraPlugin(1),
-	    ZEDCameraPlugin(2),
-            IMUPlugin(),
-	    GPSPlugin(),
-
+            OusterLidarPlugin(),
+            OusterImuPlugin(),
+            ZedImuPlugin("left"),
+            ZedImuPlugin("right"),
+            ZedImuPlugin("front"),
+            ZedImagePlugin("left"),
+            ZedImagePlugin("right"),
+            ZedImagePlugin("front"),
+            ZedCameraInfoPlugin("left"),
+            ZedCameraInfoPlugin("right"),
+            ZedCameraInfoPlugin("front"),
+            TFPlugin(),
+            TFStaticPlugin(),
         ]
 
         # Open MCAP file
@@ -43,11 +58,26 @@ class RecorderNode(Node):
         self.mcap_writer.start()
         self.get_logger().info(f"Writing to {self.mcap_path}")
 
-        # Create a subscription for each plugin
+        # Create a subscription for each plugin, and register it with the
+        # MCAP writer so messages actually get recorded (not just logged).
+        self.channel_ids = {}  # topic_name -> MCAP channel_id
         for plugin in self.plugins:
             self.get_logger().info(
                 f"Subscribing to {plugin.topic_name()}"
             )
+
+            schema_id = self.mcap_writer.register_schema(
+                name=plugin.message_type(),
+                encoding="ros2msg",
+                data=build_msgdef(plugin.message_type()).encode(),
+            )
+            channel_id = self.mcap_writer.register_channel(
+                topic=plugin.topic_name(),
+                message_encoding="cdr",
+                schema_id=schema_id,
+            )
+            self.channel_ids[plugin.topic_name()] = channel_id
+
             self.create_subscription(
                 self._get_msg_type(plugin.message_type()),
                 plugin.topic_name(),
@@ -58,21 +88,32 @@ class RecorderNode(Node):
         self.get_logger().info("Recorder started.")
 
     def _get_msg_type(self, type_string):
-        # Dynamically import the message type from a string
-        # e.g. "sensor_msgs/PointCloud2" -> sensor_msgs.msg.PointCloud2
-        parts = type_string.replace("/", ".msg.").split(".")
-        module = __import__(".".join(parts[:-1]), fromlist=[parts[-1]])
-        return getattr(module, parts[-1])
+        # Handles both 'pkg/Msg' (e.g. "sensor_msgs/PointCloud2") and
+        # 'pkg/msg/Msg' (e.g. "tf2_msgs/msg/TFMessage") - the naive
+        # string-replace approach used here before broke on the latter.
+        return import_message_class(type_string)
 
     def on_message(self, msg, plugin):
-        plugin.on_message(msg, self.get_clock().now().nanoseconds)
+        timestamp = self.get_clock().now().nanoseconds
+
+        # Plugin-specific side processing (filtering, stats, validation) -
+        # never touches the file, that's the recorder's job below.
+        plugin.on_message(msg, timestamp)
+
+        self.mcap_writer.add_message(
+            channel_id=self.channel_ids[plugin.topic_name()],
+            log_time=timestamp,
+            data=serialize_message(msg),
+            publish_time=timestamp,
+        )
+
         self.get_logger().info(
-            f"Received message on {plugin.topic_name()}"
+            f"Recorded message on {plugin.topic_name()}"
         )
 
     def destroy_node(self):
-        # Clean shutdown — close MCAP file properly
-        self.get_logger().info("Shutting down recorder, closing file...")
+        # Use standard print instead of self.get_logger().info to avoid the rosout warning
+        print("[scanner_recorder]: Shutting down recorder, closing file...")
         self.mcap_writer.finish()
         self.mcap_file.close()
 
@@ -81,7 +122,7 @@ class RecorderNode(Node):
         sidecar_path = self.mcap_path.replace(".mcap", "_meta.json")
         with open(sidecar_path, "w") as f:
             json.dump(self.session, f, indent=2)
-        self.get_logger().info(f"Metadata written to {sidecar_path}")
+        print(f"[scanner_recorder]: Metadata written to {sidecar_path}")
 
         super().destroy_node()
 
@@ -94,7 +135,11 @@ def main(args=None):
         pass
     finally:
         node.destroy_node()
-        rclpy.shutdown()
+        # Safely catch the case where ROS 2 already shut down the context
+        try:
+            rclpy.shutdown()
+        except rclpy._rclpy_pybind11.RCLError:
+            pass  # Already shut down by Ctrl+C, safe to ignore
 
 if __name__ == '__main__':
     main()
