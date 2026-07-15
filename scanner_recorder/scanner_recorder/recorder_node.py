@@ -4,6 +4,7 @@ from rclpy.serialization import serialize_message
 from datetime import datetime
 import json
 import os
+import duckdb
 
 from mcap.writer import Writer
 from .msgdef_utils import build_msgdef, import_message_class
@@ -13,27 +14,37 @@ from .plugin_zed_imu import ZedImuPlugin
 from .plugin_zed_image import ZedImagePlugin
 from .plugin_zed_camera_info import ZedCameraInfoPlugin
 from .plugin_tf import TFPlugin, TFStaticPlugin
-# plugin_fairy, plugin_zed, and plugin_gps are not imported here - the real
-# Orin publishes an Ouster LiDAR (not the Robosense Fairy from the original
-# brief) and compressed/split ZED topics (not plugin_zed.py's raw-image,
-# index-0/1/2 assumption). plugin_gps.py is kept for when GPS hardware is
-# actually live - week1_bag has nothing on a GPS topic yet.
 
 class RecorderNode(Node):
     def __init__(self):
-        super().__init__('scanner_recorder')
+        super().__init__("scanner_recorder")
 
-        # Session metadata
+        # 1. Declare ROS 2 parameters with their default values
+        self.declare_parameter("device_serial", "SCANNER-01")
+        self.declare_parameter("operator", "unknown")
+        self.declare_parameter("mission_id", "unassigned")
+        self.declare_parameter("calibration_version", "v0.1")
+        self.declare_parameter("notes", "")
+
+        # 2. Retrieve initial parameter values
+        device_serial = self.get_parameter("device_serial").value
+        operator = self.get_parameter("operator").value
+        mission_id = self.get_parameter("mission_id").value
+        calibration_version = self.get_parameter("calibration_version").value
+        notes = self.get_parameter("notes").value
+
+        # 3. Populate initial session metadata
         self.session = {
-            "device_serial": "SCANNER-01",
-            "operator": os.environ.get("OPERATOR_NAME", "unknown"),
-            "mission_id": os.environ.get("MISSION_ID", "unassigned"),
+            "device_serial": device_serial,
+            "operator": operator,
+            "mission_id": mission_id,
             "start_time": datetime.utcnow().isoformat(),
-            "calibration_version": "v0.1",
-            "notes": "",
+            "calibration_version": calibration_version,
+            "notes": notes,
         }
+        self.received_topics = set()
 
-        # Load plugins - one instance per real topic seen in week1_bag.
+        # Load plugins
         self.plugins = [
             OusterLidarPlugin(),
             OusterImuPlugin(),
@@ -58,13 +69,10 @@ class RecorderNode(Node):
         self.mcap_writer.start()
         self.get_logger().info(f"Writing to {self.mcap_path}")
 
-        # Create a subscription for each plugin, and register it with the
-        # MCAP writer so messages actually get recorded (not just logged).
-        self.channel_ids = {}  # topic_name -> MCAP channel_id
+        # Channel mapping and setup
+        self.channel_ids = {}
         for plugin in self.plugins:
-            self.get_logger().info(
-                f"Subscribing to {plugin.topic_name()}"
-            )
+            self.get_logger().info(f"Subscribing to {plugin.topic_name()}")
 
             schema_id = self.mcap_writer.register_schema(
                 name=plugin.message_type(),
@@ -89,44 +97,70 @@ class RecorderNode(Node):
                 qos
             )
 
-            self.get_logger().info("Recorder started.")
+        self.get_logger().info("Recorder started. Waiting for first sensor messages...")
 
     def _get_msg_type(self, type_string):
-        # Handles both 'pkg/Msg' (e.g. "sensor_msgs/PointCloud2") and
-        # 'pkg/msg/Msg' (e.g. "tf2_msgs/msg/TFMessage") - the naive
-        # string-replace approach used here before broke on the latter.
         return import_message_class(type_string)
 
     def on_message(self, msg, plugin):
         timestamp = self.get_clock().now().nanoseconds
+        topic_name = plugin.topic_name()
 
-        # Plugin-specific side processing (filtering, stats, validation) -
-        # never touches the file, that's the recorder's job below.
+        if topic_name not in self.received_topics:
+            self.received_topics.add(topic_name)
+            self.get_logger().info(f"--> [SUCCESS] First message received on: '{topic_name}'!")
+
         plugin.on_message(msg, timestamp)
 
         self.mcap_writer.add_message(
-            channel_id=self.channel_ids[plugin.topic_name()],
+            channel_id=self.channel_ids[topic_name],
             log_time=timestamp,
             data=serialize_message(msg),
             publish_time=timestamp,
         )
 
-        self.get_logger().info(
-            f"Recorded message on {plugin.topic_name()}"
-        )
-
     def destroy_node(self):
-        # Use standard print instead of self.get_logger().info to avoid the rosout warning
         print("[scanner_recorder]: Shutting down recorder, closing file...")
         self.mcap_writer.finish()
         self.mcap_file.close()
 
-        # Write sidecar metadata JSON
+        # Update metadata dictionary
+        self.session["device_serial"] = self.get_parameter("device_serial").value
+        self.session["operator"] = self.get_parameter("operator").value
+        self.session["mission_id"] = self.get_parameter("mission_id").value
+        self.session["calibration_version"] = self.get_parameter("calibration_version").value
+        self.session["notes"] = self.get_parameter("notes").value
         self.session["end_time"] = datetime.utcnow().isoformat()
+
+        # Write sidecar JSON
         sidecar_path = self.mcap_path.replace(".mcap", "_meta.json")
         with open(sidecar_path, "w") as f:
             json.dump(self.session, f, indent=2)
         print(f"[scanner_recorder]: Metadata written to {sidecar_path}")
+
+        # --- DIRECT DUCKDB APPEND ---
+        try:
+            db_path = "/home/user/ros2_ws/src/Project_A-C_ARU/data_catalog/recordings.db"
+            print(f"[scanner_recorder]: Logging this session directly to DuckDB at {db_path}...")
+            
+            con = duckdb.connect(db_path)
+            con.execute("""
+                INSERT INTO central_catalog VALUES (?, ?, ?, ?, ?, ?, ?, ?);
+            """, (
+                self.session["device_serial"],
+                self.session["operator"],
+                self.session["mission_id"],
+                self.session["start_time"],
+                self.session["end_time"],
+                self.session["calibration_version"],
+                self.session["notes"],
+                self.mcap_path
+            ))
+            con.close()
+            print("[scanner_recorder]: Successfully cataloged run in recordings.db!")
+        except Exception as e:
+            print(f"[scanner_recorder] [ERROR] Failed to save to DuckDB: {e}")
+        # ----------------------------
 
         super().destroy_node()
 
@@ -139,11 +173,10 @@ def main(args=None):
         pass
     finally:
         node.destroy_node()
-        # Safely catch the case where ROS 2 already shut down the context
         try:
             rclpy.shutdown()
         except rclpy._rclpy_pybind11.RCLError:
-            pass  # Already shut down by Ctrl+C, safe to ignore
+            pass
 
 if __name__ == '__main__':
     main()

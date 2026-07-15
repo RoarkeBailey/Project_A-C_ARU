@@ -1,0 +1,7 @@
+/scanner_recorder:
+  ros__parameters:
+    device_serial: "SCANNER-01"
+    calibration_version: "v0.1"
+    operator: "unknown"
+    mission_id: "unassigned"
+    notes: ""
