@@ -3,3 +3,7 @@ build/
 install/
 log/
 scanner_recorder/Recordings/
+*.db
+*.db.wal
+*.db.tmp
+

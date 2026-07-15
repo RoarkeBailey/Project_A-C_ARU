@@ -29,6 +29,8 @@ setup(
     entry_points={
         'console_scripts': [
         	'recorder_node = scanner_recorder.recorder_node:main',
+                'integrity_check = scanner_recorder.utils.integrity_check:main',
+
 	],
     },
 )
