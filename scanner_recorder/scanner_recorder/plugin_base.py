@@ -33,3 +33,11 @@ class SensorPlugin(ABC):
         timestamp is in nanoseconds.
         """
         pass
+
+    def qos_profile(self):
+        """
+        Optional QoS override. Return None (default) to use the recorder's
+        standard QoS. Override if the publisher isn't RELIABLE/VOLATILE -
+        e.g. BEST_EFFORT LiDAR data, or TRANSIENT_LOCAL latched topics.
+        """
+        return None

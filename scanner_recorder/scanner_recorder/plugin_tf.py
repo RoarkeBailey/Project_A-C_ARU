@@ -1,3 +1,4 @@
+from rclpy.qos import QoSProfile, ReliabilityPolicy, DurabilityPolicy, HistoryPolicy
 from .plugin_base import SensorPlugin
 
 class TFPlugin(SensorPlugin):
@@ -51,6 +52,14 @@ class TFStaticPlugin(SensorPlugin):
             "topic": self.topic_name(),
             "expected_rate_hz": self.expected_rate_hz(),
         }
+
+    def qos_profile(self):
+        return QoSProfile(
+            reliability=ReliabilityPolicy.RELIABLE,
+            durability=DurabilityPolicy.TRANSIENT_LOCAL,
+            history=HistoryPolicy.KEEP_LAST,
+            depth=50,
+        )
 
     def on_message(self, msg, timestamp: int):
         pass

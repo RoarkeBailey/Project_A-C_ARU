@@ -1,3 +1,4 @@
+from rclpy.qos import QoSProfile, ReliabilityPolicy, HistoryPolicy
 from .plugin_base import SensorPlugin
 
 class OusterLidarPlugin(SensorPlugin):
@@ -31,3 +32,9 @@ class OusterLidarPlugin(SensorPlugin):
 
     def on_message(self, msg, timestamp: int):
         pass
+    def qos_profile(self):
+        return QoSProfile(
+            reliability=ReliabilityPolicy.BEST_EFFORT,
+            history=HistoryPolicy.KEEP_LAST,
+            depth=5,
+        )

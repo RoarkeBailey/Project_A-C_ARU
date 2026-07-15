@@ -52,7 +52,7 @@ class RecorderNode(Node):
 
         # Open MCAP file
         timestamp = datetime.utcnow().strftime("%Y%m%dT%H%M%S")
-        self.mcap_path = f"/tmp/recording_{timestamp}.mcap"
+        self.mcap_path = f"/home/user/ros2_ws/src/Project_A-C_ARU/scanner_recorder/Recordings/recording_{timestamp}.mcap"
         self.mcap_file = open(self.mcap_path, "wb")
         self.mcap_writer = Writer(self.mcap_file)
         self.mcap_writer.start()
@@ -78,14 +78,18 @@ class RecorderNode(Node):
             )
             self.channel_ids[plugin.topic_name()] = channel_id
 
+            qos = plugin.qos_profile()
+            if qos is None:
+                qos = 10
+
             self.create_subscription(
                 self._get_msg_type(plugin.message_type()),
                 plugin.topic_name(),
                 lambda msg, p=plugin: self.on_message(msg, p),
-                10
+                qos
             )
 
-        self.get_logger().info("Recorder started.")
+            self.get_logger().info("Recorder started.")
 
     def _get_msg_type(self, type_string):
         # Handles both 'pkg/Msg' (e.g. "sensor_msgs/PointCloud2") and
