@@ -1,6 +1,7 @@
 import rclpy
 from rclpy.node import Node
 from rclpy.serialization import serialize_message
+from rclpy.executors import ExternalShutdownException
 from datetime import datetime
 import json
 import os
@@ -169,7 +170,7 @@ def main(args=None):
     node = RecorderNode()
     try:
         rclpy.spin(node)
-    except KeyboardInterrupt:
+    except (KeyboardInterrupt, ExternalShutdownException):  # Catch the shutdown exception here
         pass
     finally:
         node.destroy_node()
