@@ -1,5 +1,4 @@
 from rclpy.qos import QoSProfile, ReliabilityPolicy, DurabilityPolicy, HistoryPolicy
-
 from .plugin_base import SensorPlugin
 
 class TFPlugin(SensorPlugin):
@@ -55,11 +54,6 @@ class TFStaticPlugin(SensorPlugin):
         }
 
     def qos_profile(self):
-        # /tf_static publishers are conventionally TRANSIENT_LOCAL
-        # ("latched") - a VOLATILE subscriber only sees messages published
-        # *after* it subscribes, missing whatever was published before the
-        # recorder started up. A test recording came in at 2 messages vs
-        # the original bag's 7, consistent with exactly this.
         return QoSProfile(
             reliability=ReliabilityPolicy.RELIABLE,
             durability=DurabilityPolicy.TRANSIENT_LOCAL,

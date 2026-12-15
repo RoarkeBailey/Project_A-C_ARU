@@ -1,5 +1,4 @@
 from rclpy.qos import QoSProfile, ReliabilityPolicy, HistoryPolicy
-
 from .plugin_base import SensorPlugin
 
 class OusterImuPlugin(SensorPlugin):
@@ -22,6 +21,9 @@ class OusterImuPlugin(SensorPlugin):
             "expected_rate_hz": self.expected_rate_hz(),
         }
 
+    def on_message(self, msg, timestamp: int):
+        pass
+
     def qos_profile(self):
         # Same BEST_EFFORT issue as /ouster/points - this topic also showed
         # 0 recorded messages despite the bag playing correctly. Worth
@@ -33,6 +35,3 @@ class OusterImuPlugin(SensorPlugin):
             history=HistoryPolicy.KEEP_LAST,
             depth=20,
         )
-
-    def on_message(self, msg, timestamp: int):
-        pass

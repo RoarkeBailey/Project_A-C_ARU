@@ -1,5 +1,4 @@
 from rclpy.qos import QoSProfile, ReliabilityPolicy, HistoryPolicy
-
 from .plugin_base import SensorPlugin
 
 class OusterLidarPlugin(SensorPlugin):
@@ -31,6 +30,8 @@ class OusterLidarPlugin(SensorPlugin):
             "expected_rate_hz": self.expected_rate_hz(),
         }
 
+    def on_message(self, msg, timestamp: int):
+        pass
     def qos_profile(self):
         # The Ouster driver publishes BEST_EFFORT - confirmed via
         # `ros2 topic info -v /ouster/points` on the Orin. A RELIABLE
@@ -42,6 +43,3 @@ class OusterLidarPlugin(SensorPlugin):
             history=HistoryPolicy.KEEP_LAST,
             depth=5,
         )
-
-    def on_message(self, msg, timestamp: int):
-        pass
