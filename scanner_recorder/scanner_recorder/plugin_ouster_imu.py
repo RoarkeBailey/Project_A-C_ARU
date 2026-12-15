@@ -1,3 +1,5 @@
+from rclpy.qos import QoSProfile, ReliabilityPolicy, HistoryPolicy
+
 from .plugin_base import SensorPlugin
 
 class OusterImuPlugin(SensorPlugin):
@@ -19,6 +21,18 @@ class OusterImuPlugin(SensorPlugin):
             "topic": self.topic_name(),
             "expected_rate_hz": self.expected_rate_hz(),
         }
+
+    def qos_profile(self):
+        # Same BEST_EFFORT issue as /ouster/points - this topic also showed
+        # 0 recorded messages despite the bag playing correctly. Worth
+        # double-checking with `ros2 topic info -v /ouster/imu` if this
+        # doesn't fix it, but the Ouster driver typically applies the same
+        # QoS across its whole sensor.
+        return QoSProfile(
+            reliability=ReliabilityPolicy.BEST_EFFORT,
+            history=HistoryPolicy.KEEP_LAST,
+            depth=20,
+        )
 
     def on_message(self, msg, timestamp: int):
         pass

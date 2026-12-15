@@ -33,3 +33,15 @@ class SensorPlugin(ABC):
         timestamp is in nanoseconds.
         """
         pass
+
+    def qos_profile(self):
+        """
+        Optional QoS override for this plugin's subscription. Return None
+        (the default) to use the recorder's standard QoS (depth 10,
+        RELIABLE). Override this if the publisher uses something else -
+        e.g. many LiDAR/high-bandwidth sensor drivers publish BEST_EFFORT,
+        and a RELIABLE subscriber is *incompatible* with a BEST_EFFORT
+        publisher in DDS (not degraded - zero messages, silently, no error).
+        Return an rclpy.qos.QoSProfile if you need something non-default.
+        """
+        return None

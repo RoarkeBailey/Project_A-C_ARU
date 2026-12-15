@@ -50,9 +50,20 @@ class RecorderNode(Node):
             TFStaticPlugin(),
         ]
 
-        # Open MCAP file
+        # Open MCAP file - OUTPUT_DIR env var overrides the default below.
+        # NOTE: os.path.expanduser() is required here - Python's open()
+        # does NOT expand '~' to the home directory the way a shell does;
+        # a literal '~' in a path is just a relative path Python may or may
+        # not be able to resolve depending on the current working directory.
         timestamp = datetime.utcnow().strftime("%Y%m%dT%H%M%S")
-        self.mcap_path = f"/tmp/recording_{timestamp}.mcap"
+        output_dir = os.path.expanduser(
+            os.environ.get(
+                "OUTPUT_DIR",
+                "~/ros2_ws/src/Project_A-C_ARU/scanner_recorder/Recordings",
+            )
+        )
+        os.makedirs(output_dir, exist_ok=True)
+        self.mcap_path = os.path.join(output_dir, f"recording_{timestamp}.mcap")
         self.mcap_file = open(self.mcap_path, "wb")
         self.mcap_writer = Writer(self.mcap_file)
         self.mcap_writer.start()
@@ -78,11 +89,18 @@ class RecorderNode(Node):
             )
             self.channel_ids[plugin.topic_name()] = channel_id
 
+            # Use the plugin's own QoS override if it declares one (e.g.
+            # BEST_EFFORT for the Ouster, TRANSIENT_LOCAL for /tf_static) -
+            # otherwise fall back to the same depth-10 default as before.
+            qos = plugin.qos_profile()
+            if qos is None:
+                qos = 10
+
             self.create_subscription(
                 self._get_msg_type(plugin.message_type()),
                 plugin.topic_name(),
                 lambda msg, p=plugin: self.on_message(msg, p),
-                10
+                qos
             )
 
         self.get_logger().info("Recorder started.")
